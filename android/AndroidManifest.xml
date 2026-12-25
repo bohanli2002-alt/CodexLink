@@ -1,0 +1,19 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="local.codexlink.universal" android:versionCode="1" android:versionName="1.1.0">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="36"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <application android:allowBackup="false" android:label="Codex 随行通用版"
+        android:icon="@mipmap/launcher" android:roundIcon="@mipmap/launcher"
+        android:theme="@style/ConsoleTheme" android:networkSecurityConfig="@xml/network"
+        android:allowClearUserData="true" android:supportsRtl="true"
+        android:hardwareAccelerated="true">
+        <activity android:name=".ConsoleActivity" android:launchMode="singleTask"
+            android:exported="true" android:windowSoftInputMode="adjustResize"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|uiMode|keyboardHidden|keyboard|density">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

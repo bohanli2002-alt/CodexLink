@@ -1,0 +1,14 @@
+/android/build/
+/webapp/upstream-worktree/
+*.apk
+*.keystore
+*.p12
+*.jks
+*.dpapi
+*.pem
+.env*
+*.log
+local.properties
+state.json
+node_modules/
+.DS_Store
